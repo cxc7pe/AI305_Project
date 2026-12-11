@@ -1,0 +1,18 @@
+{
+  "numerical": [
+    "Year",
+    "Engine_Size",
+    "Mileage"
+  ],
+  "categorical": [
+    "Make",
+    "Type",
+    "Origin",
+    "Color",
+    "Options",
+    "Fuel_Type",
+    "Gear_Type",
+    "Region"
+  ],
+  "sklearn_version": "1.9.0"
+}
